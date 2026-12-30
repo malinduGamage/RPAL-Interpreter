@@ -37,8 +37,7 @@ def test_program(program_name):
 
     # Check if the source file exists
     if not os.path.exists(source_file_path):
-        print(f"Error: '{program_name}' file not found in the rpal_sources directory.")
-        return None
+        pytest.fail(f"Error: '{program_name}' file not found in the rpal_sources directory.")
 
      # Execution: Obtain actual output by interpreting the program using the Evaluator
     evaluator = Evaluator()

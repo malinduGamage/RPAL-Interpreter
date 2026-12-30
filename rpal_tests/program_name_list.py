@@ -27,8 +27,8 @@ test_programs = [
     "if2",          # Test program for if condition version 2
     "infix",        # Test program for infix operation
     "infix2",       # Test program for infix operation version 2
-    "innerprod",    # Test program for inner product operation
-    "innerprod2",   # Test program for inner product operation version 2
+    "Innerprod",    # Test program for inner product operation
+    "Innerprod2",   # Test program for inner product operation version 2
     "pairs1",       # Test program for pairs version 1
     "pairs2",       # Test program for pairs version 2
     "pairs3",       # Test program for pairs version 3

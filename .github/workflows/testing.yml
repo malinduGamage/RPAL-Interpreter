@@ -13,17 +13,17 @@ jobs:
       - name: Checkout code
         uses: actions/checkout@v4
 
-      - name: Setup Python 3.8
+      - name: Setup Python 3.12
         if: matrix.os == 'ubuntu-latest'
         uses: actions/setup-python@v5
         with:
-          python-version: 3.8
+          python-version: 3.12
 
-      - name: Setup Python 3.8 on Windows
+      - name: Setup Python 3.12 on Windows
         if: matrix.os == 'windows-latest'
         uses: actions/setup-python@v5
         with:
-          python-version: 3.8
+          python-version: 3.12
 
       - name: Install dependencies
         run: |

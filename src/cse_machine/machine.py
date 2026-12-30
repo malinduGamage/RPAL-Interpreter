@@ -219,8 +219,9 @@ class CSEMachine:
         push it onto the stack. Set the environment of the lambda expression to the current environment.
         """
         lambda_ = self.control.pop()
-        lambda_.env = self.current_enviroment
-        self.stack.push(lambda_)
+        # A new element each time: the lambda in the control structure is shared, so setting
+        # its environment directly would also change closures already made from it.
+        self.stack.push(ControlStructureElement("lambda", lambda_.value, lambda_.bounded_variable, lambda_.control_structure, self.current_enviroment))
         
     @add_table_data_decorator("3")
     def CSErule3(self):
